@@ -1,0 +1,7 @@
+{
+  "name": "resume-assistant",
+  "version": "1.0.0",
+  "description": "A personal, Claude Code powered job-search assistant. Learns your career from your CV, then tailors a one-page resume to any job posting.",
+  "license": "MIT",
+  "private": true
+}

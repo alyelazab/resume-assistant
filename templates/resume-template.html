@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<!--
+  Resume layout — DO NOT edit the CSS. The spacing is tuned to fit one page.
+  The tailor-resume skill clones this file into output/ and replaces the tokens
+  and the marked content regions. Tokens:
+    {{NAME}}          full name
+    {{CONTACT_LINE}}  Location · Phone · Email · <a>Link1</a> · <a>Link2</a> ...
+  Use &middot; (·) between contact items, &mdash; (—) as the company/role divider,
+  and &ndash; (–) between dates. Keep section order: Summary, Experience,
+  Projects (optional), Education, Skills.
+-->
+<html>
+<head>
+<style>
+  @page { size: letter; margin: 0.5in; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: "Times New Roman", Times, serif; font-size: 10pt; line-height: 1.2; color: #000; }
+
+  .name { text-align: center; font-size: 14pt; font-weight: bold; margin-bottom: 1px; }
+  .contact { text-align: center; font-size: 9.5pt; margin-bottom: 6px; }
+  .contact a { color: #000; }
+
+  .section-header {
+    font-size: 11pt; font-weight: bold; text-transform: uppercase;
+    border-bottom: 1px solid #000; padding-bottom: 1px;
+    margin-top: 8px; margin-bottom: 4px;
+  }
+
+  .job-row { display: flex; justify-content: space-between; align-items: baseline; margin-top: 5px; margin-bottom: 1px; }
+  .job-left { }
+  .company { font-weight: bold; }
+  .role { font-style: italic; }
+  .dates { white-space: nowrap; padding-left: 8px; }
+
+  .summary { margin-top: 3px; }
+
+  ul { list-style: disc; padding-left: 18px; margin: 0; }
+  li { margin: 0.5px 0; }
+
+  .project { margin: 1px 0; }
+  .project-name { font-weight: bold; }
+
+  .edu-row { display: flex; justify-content: space-between; align-items: baseline; margin-top: 3px; }
+  .gpa { margin-top: 0; }
+
+  .skills { margin-top: 3px; }
+</style>
+</head>
+<body>
+
+<div class="name">{{NAME}}</div>
+<div class="contact">{{CONTACT_LINE}}</div>
+
+<div class="section-header">Summary</div>
+<div class="summary"><!-- SUMMARY: 3-4 lines, tailored to the role, no bullets --></div>
+
+<div class="section-header">Experience</div>
+
+<!-- EXPERIENCE: repeat one block per role, most recent first.
+<div class="job-row">
+  <div class="job-left"><span class="company">Company</span> &mdash; <span class="role">Role Title</span></div>
+  <div class="dates">Mon YYYY &ndash; Mon YYYY</div>
+</div>
+<ul>
+  <li>Action verb + what was done + outcome/metric</li>
+</ul>
+-->
+
+<div class="section-header">Projects</div>
+<!-- PROJECTS (optional, drop section if none):
+<div class="project"><span class="project-name">Project Name</span>: one-line description with the stack and outcome.</div>
+-->
+
+<div class="section-header">Education</div>
+<!-- EDUCATION:
+<div class="edu-row">
+  <div><span class="company">School</span> &mdash; <span class="role">Degree</span></div>
+  <div class="dates">Mon YYYY</div>
+</div>
+<div class="gpa">GPA: X.XX &middot; Honors</div>
+-->
+
+<div class="section-header">Skills</div>
+<div class="skills"><!-- SKILLS: single line, separated by &middot; --></div>
+
+</body>
+</html>
